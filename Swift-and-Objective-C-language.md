@@ -2,7 +2,7 @@
     - [Classes and objects](#classes-and-objects)
     - [Properties or attributes](#properties-or-attributes)
     - [Methods](#methods)
-    - Inheritance
+    - [Inheritance](#inheritance)
     - Encapsulation
     - Polymorphism
   - Syntax
@@ -60,3 +60,13 @@
 
 **Swift**
 - [The Many Faces of Swift Functions](https://www.objc.io/issues/16-swift/swift-functions/)
+
+## Inheritance
+
+**Objective C**
+- [Objective-C Inheritance](http://www.tutorialspoint.com/objective_c/objective_c_inheritance.htm)
+- [Abstract classes in Objective-C](https://digitalleaves.com/blog/2013/09/abstract-classes-in-objective-c/)
+
+**Swift**
+- [Inheritance](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/Inheritance.html)
+- [How to Create an Abstract Class in Swift](http://makeapppie.com/2015/08/07/a-swift-tutorial-for-working-with-classes-part-3-abstract-classes/)
