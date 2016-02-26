@@ -1,7 +1,7 @@
   - [Object-oriented programming](#object-oriented-programming)
     - [Classes and objects](#classes-and-objects)
     - [Properties or attributes](#properties-or-attributes)
-    - Methods
+    - [Methods](#methods)
     - Messages
     - Inheritance
     - Encapsulation
@@ -52,3 +52,12 @@
 **Swift**
 - [Properties](http://www.tutorialspoint.com/swift/swift_properties.htm)
 - [Lazy Initialization with Swift](http://mikebuss.com/2014/06/22/lazy-initialization-swift/)
+
+## Methods
+
+**Objective C**
+- [Methods](http://rypress.com/tutorials/objective-c/methods)
+- [Objective-C Succinctly: Methods](http://code.tutsplus.com/tutorials/objective-c-succinctly-methods--mobile-22014)
+
+**Swift**
+- [The Many Faces of Swift Functions](https://www.objc.io/issues/16-swift/swift-functions/)
