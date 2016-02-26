@@ -1,4 +1,4 @@
- - Object-oriented programming
+  - Object-oriented programming
     - Classes and objects
     - Properties or attributes
     - Methods
