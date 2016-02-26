@@ -2,7 +2,6 @@
     - [Classes and objects](#classes-and-objects)
     - [Properties or attributes](#properties-or-attributes)
     - [Methods](#methods)
-    - Messages
     - Inheritance
     - Encapsulation
     - Polymorphism
