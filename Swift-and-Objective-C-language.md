@@ -3,7 +3,7 @@
     - [Properties or attributes](#properties-or-attributes)
     - [Methods](#methods)
     - [Inheritance](#inheritance)
-    - Encapsulation
+    - [Encapsulation](https://github.com/ifobos/iOS-Competencies/wiki/Swift-and-Objective-C-language/_edit#encapsulation)
     - Polymorphism
   - Syntax
     - Messaging
@@ -70,3 +70,11 @@
 **Swift**
 - [Inheritance](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/Inheritance.html)
 - [How to Create an Abstract Class in Swift](http://makeapppie.com/2015/08/07/a-swift-tutorial-for-working-with-classes-part-3-abstract-classes/)
+
+## Encapsulation
+
+**Objective C**
+- [Encapsulating Data](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/EncapsulatingData/EncapsulatingData.html)
+
+**Swift**
+- [Access Control](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/AccessControl.html)
