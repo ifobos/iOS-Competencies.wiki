@@ -1,6 +1,6 @@
-  - Object-oriented programming
-    - Classes and objects
-    - Properties or attributes
+  - [Object-oriented programming](#object-oriented-programming)
+    - [Classes and objects](#classes-and-objects)
+    - [Properties or attributes](#properties-or-attributes)
     - Methods
     - Messages
     - Inheritance
@@ -24,3 +24,31 @@
     - Interoperability
     - Mix and Match
     - Migration
+
+
+# Object-oriented programming
+
+**Objective C**
+- [Object-Oriented Programming with Objective-C](https://developer.apple.com/library/prerelease/tvos/documentation/Cocoa/Conceptual/OOP_ObjC/Introduction/Introduction.html)
+
+**Swift**
+- [Intro to Object-Oriented Design in Swift: Part 1/2](http://www.raywenderlich.com/81952/intro-object-oriented-design-swift-part-1)
+- [Intro to Object-Oriented Design in Swift: Part 2/2](http://www.raywenderlich.com/81953/intro-object-oriented-design-swift-part-2)
+
+## Classes and objects
+
+**Objective C**
+- [How To: Objective C Initializer Patterns](https://blog.twitter.com/2014/how-to-objective-c-initializer-patterns)
+
+**Swift**
+- [Classes and Initialization](https://www.makeschool.com/tutorials/learn-swift-by-example-pt-3-classes-initialization)
+
+## Properties or attributes
+
+**Objective C**
+- [Properties](http://rypress.com/tutorials/objective-c/properties)
+- [Lazy Instantiation in Objective-C](https://schmij.wordpress.com/2013/09/27/lazy-instantiation-in-objective-c/)
+
+**Swift**
+- [Properties](http://www.tutorialspoint.com/swift/swift_properties.htm)
+- [Lazy Initialization with Swift](http://mikebuss.com/2014/06/22/lazy-initialization-swift/)
