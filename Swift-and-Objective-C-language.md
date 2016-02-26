@@ -1,0 +1,26 @@
+ - Object-oriented programming
+    - Classes and objects
+    - Properties or attributes
+    - Methods
+    - Messages
+    - Inheritance
+    - Encapsulation
+    - Polymorphism
+  - Syntax
+    - Messaging
+    - Class definition and properties
+    - Integration with C/C++
+  - Memory management
+    - Automatic Reference Counting
+      - Strong/weak pointers
+    - Manual Reference Counting
+      - Autoreleased objects
+  - Code design patterns
+    - Blocks
+    - Target/action
+    - Protocols
+    - Categories
+  - Swift with Cocoa and Objective-C
+    - Interoperability
+    - Mix and Match
+    - Migration
