@@ -6,8 +6,8 @@
   - [Integration with C/C++](#integration-with-cc)
   - [Memory management](#memory-management)
     - [Automatic Reference Counting And Manual Retain Release](#automatic-reference-counting-and-manual-retain-release)
-  - Code design patterns
-    - Blocks
+  - [Code design patterns](#code-design-patterns)
+    - [Blocks](#blocks)
     - Target/action
     - Protocols
     - Categories
@@ -72,3 +72,12 @@
 
 **Swift**
 - [Memory management in Swift — Principles, Prevention and Cures](https://medium.com/hacking-ios/memory-management-in-swift-principles-prevention-and-cures-31116ae0834f#.yso036tq6)
+
+# Code design patterns
+## Blocks
+
+**Objective C**
+- [Blocks](http://rypress.com/tutorials/objective-c/blocks)
+
+**Swift**
+- [Swift Closures](http://devmonologue.com/ios/ios/swift-closures/)
