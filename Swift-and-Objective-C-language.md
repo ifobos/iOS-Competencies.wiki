@@ -4,11 +4,8 @@
   - [Selectors](#selectors)
   - [Abstract Class](#abstract-class)
   - [Integration with C/C++](#integration-with-cc)
-  - Memory management
-    - Automatic Reference Counting
-      - Strong/weak pointers
-    - Manual Reference Counting
-      - Autoreleased objects
+  - [Memory management](#memory-management)
+    - [Automatic Reference Counting And Manual Retain Release](#automatic-reference-counting-and-manual-retain-release)
   - Code design patterns
     - Blocks
     - Target/action
@@ -63,3 +60,15 @@
 
 **Swift**
 - [Using C ++ code and libraries in applications written in Swift](https://www.ekreative.com/blog/using-c-code-and-libraries-in-applications-written-in-swift)
+
+# Memory management
+
+- [iOS - Memory Management](http://www.tutorialspoint.com/ios/ios_memory_management.htm)
+
+## Automatic Reference Counting And Manual Retain Release
+
+**Objective C**
+- [Memory Management](http://rypress.com/tutorials/objective-c/memory-management)
+
+**Swift**
+-[Memory management in Swift — Principles, Prevention and Cures](https://medium.com/hacking-ios/memory-management-in-swift-principles-prevention-and-cures-31116ae0834f#.yso036tq6)
