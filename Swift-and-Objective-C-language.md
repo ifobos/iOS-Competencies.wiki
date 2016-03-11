@@ -74,6 +74,7 @@
 - [Memory management in Swift — Principles, Prevention and Cures](https://medium.com/hacking-ios/memory-management-in-swift-principles-prevention-and-cures-31116ae0834f#.yso036tq6)
 
 # Code design patterns
+
 ## Blocks
 
 **Objective C**
@@ -81,3 +82,11 @@
 
 **Swift**
 - [Swift Closures](http://devmonologue.com/ios/ios/swift-closures/)
+
+## Target/action
+
+**Objective C**
+- [Cocoa's Target-Action Pattern](http://justinvoss.com/2011/08/19/cocoa-target-action/)
+
+**Swift**
+- [Target-Action in Swift](https://medium.com/@guanshanliu/target-action-in-swift-6d604a8cc3a4#.y4i5os4j4)
