@@ -8,7 +8,7 @@
     - [Automatic Reference Counting And Manual Retain Release](#automatic-reference-counting-and-manual-retain-release)
   - [Code design patterns](#code-design-patterns)
     - [Blocks](#blocks)
-    - Target/action
+    - [Target/action](#targetaction)
     - Protocols
     - Categories
   - Swift with Cocoa and Objective-C
