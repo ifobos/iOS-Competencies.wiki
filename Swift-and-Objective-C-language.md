@@ -9,8 +9,8 @@
   - [Code design patterns](#code-design-patterns)
     - [Blocks](#blocks)
     - [Target/action](#targetaction)
-    - Protocols
-    - Categories
+    - [Protocols](#protocols)
+    - [Categories | Extensions](#categories--extensions)
   - Swift with Cocoa and Objective-C
     - Interoperability
     - Mix and Match
@@ -42,6 +42,7 @@
 
 **Objective C**
 - [Objective-C Succinctly: Methods](http://code.tutsplus.com/tutorials/objective-c-succinctly-methods--mobile-22014)
+
 **Swift**
 - [Selector](http://en.swifter.tips/selector/)
 
@@ -90,3 +91,19 @@
 
 **Swift**
 - [Target-Action in Swift](https://medium.com/@guanshanliu/target-action-in-swift-6d604a8cc3a4#.y4i5os4j4)
+
+## Protocols
+
+**Objective C**
+- [Protocols](http://rypress.com/tutorials/objective-c/protocols)
+
+**Swift**
+- [Protocols](http://books.aidanf.net/learn-swift/protocols)
+
+## Categories | Extensions
+
+**Objective C**
+- [Categories](http://rypress.com/tutorials/objective-c/categories)
+
+**Swift**
+- [Swift Extensions](http://www.littlelines.com/blog/2014/06/06/2014-swift-extensions/)
