@@ -1,0 +1,31 @@
+- UIKit
+ - View hierarchy
+ - Drawing events
+ - Touch events
+ - Animation
+- Multimedia
+ - Configuration
+ - AVFoundation
+ - C APIs
+- Camera
+- Microphone
+- Sharing and social networking
+- CoreData
+- CoreSpotlight
+- Foundation
+ - Application loop
+ - Threads
+ - Networking
+- MapKit
+- Passbook
+- CoreLocation
+- Bluetooth
+- Notifications
+ - Local notifications
+ - Push notifications (APNS)
+- CoreMotion
+- GameKit
+- SpriteKit
+- Touch ID
+- 3D Touch
+- CoreAnimation
