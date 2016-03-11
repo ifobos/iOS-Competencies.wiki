@@ -11,10 +11,7 @@
     - [Target/action](#targetaction)
     - [Protocols](#protocols)
     - [Categories | Extensions](#categories--extensions)
-  - Swift with Cocoa and Objective-C
-    - Interoperability
-    - Mix and Match
-    - Migration
+  - [Swift with Cocoa and Objective-C](#swift-with-cocoa-and-objective-c)
 
 # Programming language
 - [Objective C](http://www.tutorialspoint.com/objective_c/)
@@ -107,3 +104,7 @@
 
 **Swift**
 - [Swift Extensions](http://www.littlelines.com/blog/2014/06/06/2014-swift-extensions/)
+
+# Swift with Cocoa and Objective-C
+
+- [Using Swift with Cocoa and Objective-C](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/BuildingCocoaApps/)
